@@ -196,7 +196,7 @@ If you would like to ignore this change in existing applications, set the follow
 In order to roll out the new default when upgrading from `7.0` to `7.1`, there are three configuration variables to keep in mind.
 
 ```ruby
-config.active_support.default_verifier_serializer
+config.active_support.default_message_verifier_serializer
 config.active_support.fallback_to_marshal_deserialization
 config.active_support.use_marshal_serialization
 ```
